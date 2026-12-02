@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Weather Intelligence",
+  "description": "Real-time meteorological dashboard, 7-day temperature trends, and rule-based daily planning powered by Open-Meteo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
